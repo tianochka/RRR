@@ -1,0 +1,56 @@
+.header__botton-navigation {display: none;}
+.header__bottom
+{   
+    max-width: 100%;
+    padding: 16px 0;
+    background-color: #E1EDE6;
+}
+.header__bottom .g-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* ключевое изменение */
+    gap: 0;  /* убираем глобальный gap, чтобы не сдвигал корзину */
+}
+.header__top{
+    padding: 16px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header__bottom .header__logo{
+    display: none;
+}
+.header__navigation-cart{
+    margin-left: 0;
+    flex-shrink: 0;        /* запретить уменьшение корзины */
+    max-width: 24px;       /* ограничить максимальную ширину, поставь размер иконки */
+    min-width: 24px;       /* чтобы не «съехала» */
+    height: auto;
+}
+
+@media (min-width:690px)
+{
+    .header__bottom{
+        margin: 0 auto;
+    }
+    .header__botton-navigation
+    {
+        display: flex;
+        gap: 60px;
+    }
+    .header__botton-navigation-link{
+        color: #2C2D35;
+    }
+    .header__navigation-cart{
+        display: none;
+    }
+    .header__top{
+        display: none;
+    }
+    .header__bottom-burger{
+        display: none;
+    }
+    .g-container .header__logo{
+    display: inline;
+    }
+}
